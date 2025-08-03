@@ -1,0 +1,26 @@
+.App {
+  width: 100%;
+  /* max-width: 1200px; */
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.App h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.App h3 {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+svg {
+  border: 1px solid #ddd;
+  background-color: #f9f9f9;
+}
