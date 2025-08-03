@@ -1,8 +1,3 @@
-export interface ChartData {
-  title: string;
-  data: [number, number | number[]][];
-}
-
 export interface ChartProps {
   chartData: ChartData;
 }
@@ -29,4 +24,9 @@ export type AppendXAxesParams = {
 export type AppendYAxesParams = {
   svg: d3.Selection<SVGGElement, unknown, null, undefined>;
   yScale: d3.ScaleLinear<number, number, never>;
+};
+
+export type ChartData = {
+  title: string;
+  data: [number, number | number[]][];
 };
